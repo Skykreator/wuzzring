@@ -1,4 +1,3 @@
-
 {
     "entries": [
         {
@@ -30,6 +29,12 @@
             "title": "moltma.com",
             "author": "Max Oltmanns",
             "url": "https://moltma.com"
+        },
+        {
+            "id": "minkus;",
+            "title": "noah.braunfeld.dev",
+            "author": "Noah Braunfeld",
+            "url": "https://noah.braunfeld.dev"
         }
     ]
 }
